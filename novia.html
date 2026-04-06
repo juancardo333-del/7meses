@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7 Meses Juntos</title>
+    <style>
+        :root {
+            --rosa-principal: #d81b60;
+            --fondo: #fce4ec;
+            --texto: #5d4037;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background-color: var(--fondo);
+            color: var(--texto);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 { color: var(--rosa-principal); font-size: 2.5rem; margin-bottom: 10px; }
+        .instruccion { font-style: italic; color: #ad1457; animation: bounce 2s infinite; }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-10px);}
+            60% {transform: translateY(-5px);}
+        }
+
+        .contenedor-recuerdos {
+            max-width: 500px;
+            width: 90%;
+            margin-bottom: 50px;
+        }
+
+        .recuerdo {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-bottom: 60px;
+            overflow: hidden;
+            border: 1px solid rgba(216, 27, 96, 0.1);
+        }
+
+        .recuerdo img {
+            width: 100%;
+            display: block;
+            height: auto;
+        }
+
+        .texto-recuerdo {
+            padding: 25px;
+            text-align: center;
+            font-style: italic;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        .mensaje-final {
+            max-width: 600px;
+            width: 85%;
+            text-align: center;
+            background: white;
+            padding: 40px 30px;
+            border-radius: 20px;
+            margin: 40px 0 100px 0;
+            border-top: 6px solid var(--rosa-principal);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .mensaje-final p { font-size: 1.2rem; line-height: 1.8; margin-bottom: 20px; }
+        .firma { color: var(--rosa-principal); font-weight: bold; font-size: 1.4rem; }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Nuestra Historia</h1>
+        <p>7 meses de momentos inolvidables</p>
+        <p class="instruccion">Desliza hacia abajo... ↓</p>
+    </header>
+
+    <div class="contenedor-recuerdos">
+        <div class="recuerdo">
+            <img src="img/image1.png" alt="Nuestro primer recuerdo">
+            <div class="texto-recuerdo">
+                "Este es el primer recuerdo que quisimos grabar para nuestra relación."
+            </div>
+        </div>
+
+        <div class="recuerdo">
+            <img src="img/image2.png" alt="Nuestros ojos">
+            <div class="texto-recuerdo">
+                "Esta fue la primera vez que tuviste contacto con una parte de mi familia y la primera vez donde expresamos que ya sentíamos que nos amábamos."
+            </div>
+        </div>
+
+        <div class="recuerdo">
+            <img src="img/image3.png" alt="Cara pintada">
+            <div class="texto-recuerdo">
+                "Esta es nuestra foto más reciente, y aunque no tiene tanto significado, detrás de ella hay risas y un momento donde fue muy divertido para los dos."
+            </div>
+        </div>
+    </div>
+
+    <div class="mensaje-final">
+        <p>Con solo estas 3 fotos te demuestro que en cada momento guardamos experiencias y momentos que son únicos y como estos recuerdos y experiencias hay muchos más y los que faltan para los dos, por más diferencias que tengamos ninguno se quiere separar del otro.</p>
+        <div class="firma">Te amo demasiado mi negrita hermosa</div>
+    </div>
+
+</body>
+</html>
